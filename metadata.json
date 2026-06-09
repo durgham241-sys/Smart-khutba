@@ -1,0 +1,6 @@
+{
+  "name": "الخطبة الفدكية",
+  "description": "تطبيق تفاعلي مخصص لقراءة ودراسة الخطبة الفدكية للسيدة فاطمة الزهراء عليها السلام بأسلوب عصري مدعوم بالذكاء الاصطناعي لتفسير البلاغة والمعاضد التاريخية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
